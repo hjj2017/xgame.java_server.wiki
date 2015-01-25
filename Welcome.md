@@ -2,4 +2,4 @@ Xgame 是一个 SLG 类型的游戏服务器框架。消息层使用 MINA 进行
 
 ![线程架构](https://github.com/hjj2017/xgame-code_server-java8/blob/master/doc/imgs/thread_summary.png)
 
-Xgame 框架来源于“人人游戏”的服务器框架。当然，仅限于思路而不是源码。并且 Xgame 在代码和思路上已经做了很多调整，比原始代码更加严谨且更加简洁！
+Xgame 框架来源于“人人游戏”的服务器框架。当然，仅限于思路而不是源码。并且 Xgame 在代码和思路上已经做了很多修改，比原始代码更加严谨且更加简洁！
